@@ -1,12 +1,6 @@
 import type { DailyRecord } from './components/MainLayout';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 
-const API_BASE_URL = import.meta.env.PROD 
-  ? '/api' 
-  : 'http://localhost:3001/api';
-
-// 建议改为：
-// fetch(`${API_BASE_URL}/auth/login`, ...)';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || 'https://milk-tea-assistant.vercel.app/';
 
 type User = {
   id: string;
